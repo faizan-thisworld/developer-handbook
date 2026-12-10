@@ -341,6 +341,11 @@
       "target": "sql"
     },
     {
+      "source": "mongodb",
+      "relation": "used-with",
+      "target": "node-js"
+    },
+    {
       "source": "nginx",
       "relation": "depends-on",
       "target": "linux-2"

@@ -19,3 +19,4 @@ All notable changes are recorded here. The format follows [Keep a Changelog](htt
 - Commit message convention in `CONTRIBUTING.md`.
 - Contribution guidelines (`CONTRIBUTING.md`), code of conduct, and reader-focus rules in `STYLE.md`.
 - Repository skeleton: topic registry, document template, style guide, validation and graph tooling, continuous integration and staleness workflows (GitHub Actions on current Node 24 majors).
+- Document "MongoDB" (MongoDB Server 9.0, Node.js driver 7.10.0) with its Hello World+ example (examples/mongodb/).

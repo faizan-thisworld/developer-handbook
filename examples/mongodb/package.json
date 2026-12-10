@@ -1,0 +1,19 @@
+{
+  "name": "hello-mongodb",
+  "version": "1.0.0",
+  "description": "Hello World+ project for the MongoDB document of the Developer Handbook",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "init-replset": "node scripts/init-replset.js",
+    "start": "node src/main.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "mongodb": "7.10.0"
+  }
+}

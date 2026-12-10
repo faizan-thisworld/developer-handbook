@@ -81,6 +81,7 @@ flowchart LR
   laravel ---|used with| sql
   linux_2 -->|depends on| linux_1
   mongodb -.-|alternative to| sql
+  mongodb ---|used with| node_js
   nginx -->|depends on| linux_2
   nginx ---|used with| system_design
   node_js -->|depends on| javascript_advanced
@@ -134,6 +135,7 @@ flowchart LR
 | Laravel | used with | SQL |
 | Linux, Part 2: Networking, systemd, SSH, and Security | depends on | Linux, Part 1: Shell, Files, Permissions, and Processes |
 | MongoDB | alternative to | SQL |
+| MongoDB | used with | Node.js |
 | Nginx | depends on | Linux, Part 2: Networking, systemd, SSH, and Security |
 | Nginx | used with | System Design |
 | Node.js | depends on | Advanced JavaScript |

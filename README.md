@@ -51,7 +51,7 @@ Status legend: `planned` (not yet written), `draft`, `review`, `published`.
 
 | Topic | Profile | Status | Last verified |
 | --- | --- | --- | --- |
-| MongoDB | tool | planned | - |
+| [MongoDB](docs/04-data-infrastructure/mongodb.md) | tool | draft | 2026-12-10 |
 | Apache HTTP Server | tool | planned | - |
 | Nginx | tool | planned | - |
 | CI/CD | tool | planned | - |
