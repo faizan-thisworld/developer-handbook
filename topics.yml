@@ -1,0 +1,293 @@
+# Master registry of topics: the single source of truth for slugs, tracks,
+# profiles and planned relations. Documents refine these in their front matter.
+#
+# profile:  tool | language | framework | theory | practice
+# kickstart: project | worked-example | none
+# status:   planned | draft | review | published
+# relation: depends-on | part-of | alternative-to | used-with | extends
+
+tracks:
+  - id: 01-foundations
+    title: Foundations
+  - id: 02-languages
+    title: Languages
+  - id: 03-runtimes-frameworks
+    title: Runtimes and Frameworks
+  - id: 04-data-infrastructure
+    title: Data and Infrastructure
+  - id: 05-architecture-ai
+    title: Architecture and AI
+  - id: 06-professional-practice
+    title: Professional Practice
+
+topics:
+  # ---- 01 Foundations ----
+  - slug: linux
+    title: Linux
+    track: 01-foundations
+    profile: tool
+    kickstart: project
+    status: planned
+    related: []
+  - slug: git-github
+    title: Git and GitHub
+    track: 01-foundations
+    profile: tool
+    kickstart: project
+    status: planned
+    related: []
+  - slug: sql
+    title: SQL
+    track: 01-foundations
+    profile: language
+    kickstart: project
+    status: planned
+    related:
+      - {slug: mongodb, relation: alternative-to}
+  - slug: rest-api
+    title: REST APIs
+    track: 01-foundations
+    profile: theory
+    kickstart: project
+    status: planned
+    related: []
+
+  # ---- 02 Languages ----
+  - slug: javascript-advanced
+    title: Advanced JavaScript
+    track: 02-languages
+    profile: language
+    kickstart: project
+    status: planned
+    related: []
+  - slug: typescript
+    title: TypeScript
+    track: 02-languages
+    profile: language
+    kickstart: project
+    status: planned
+    related:
+      - {slug: javascript-advanced, relation: extends}
+  - slug: php
+    title: PHP
+    track: 02-languages
+    profile: language
+    kickstart: project
+    status: planned
+    related: []
+  - slug: python
+    title: Python
+    track: 02-languages
+    profile: language
+    kickstart: project
+    status: planned
+    related: []
+  - slug: java
+    title: Java
+    track: 02-languages
+    profile: language
+    kickstart: project
+    status: planned
+    related: []
+  - slug: kotlin
+    title: Kotlin
+    track: 02-languages
+    profile: language
+    kickstart: project
+    status: planned
+    related:
+      - {slug: java, relation: used-with}
+
+  # ---- 03 Runtimes and Frameworks ----
+  - slug: node-js
+    title: Node.js
+    track: 03-runtimes-frameworks
+    profile: framework
+    kickstart: project
+    status: planned
+    related:
+      - {slug: javascript-advanced, relation: depends-on}
+  - slug: express
+    title: Express
+    track: 03-runtimes-frameworks
+    profile: framework
+    kickstart: project
+    status: planned
+    related:
+      - {slug: node-js, relation: depends-on}
+      - {slug: rest-api, relation: used-with}
+  - slug: laravel
+    title: Laravel
+    track: 03-runtimes-frameworks
+    profile: framework
+    kickstart: project
+    status: planned
+    related:
+      - {slug: php, relation: depends-on}
+      - {slug: sql, relation: used-with}
+      - {slug: rest-api, relation: used-with}
+  - slug: react
+    title: React
+    track: 03-runtimes-frameworks
+    profile: framework
+    kickstart: project
+    status: planned
+    related:
+      - {slug: javascript-advanced, relation: depends-on}
+      - {slug: typescript, relation: used-with}
+  - slug: angular
+    title: Angular
+    track: 03-runtimes-frameworks
+    profile: framework
+    kickstart: project
+    status: planned
+    related:
+      - {slug: typescript, relation: depends-on}
+  - slug: react-native
+    title: React Native
+    track: 03-runtimes-frameworks
+    profile: framework
+    kickstart: project
+    status: planned
+    related:
+      - {slug: react, relation: extends}
+
+  # ---- 04 Data and Infrastructure ----
+  - slug: mongodb
+    title: MongoDB
+    track: 04-data-infrastructure
+    profile: tool
+    kickstart: project
+    status: planned
+    related:
+      - {slug: express, relation: used-with}
+  - slug: apache
+    title: Apache HTTP Server
+    track: 04-data-infrastructure
+    profile: tool
+    kickstart: project
+    status: planned
+    related:
+      - {slug: linux, relation: depends-on}
+      - {slug: nginx, relation: alternative-to}
+  - slug: nginx
+    title: Nginx
+    track: 04-data-infrastructure
+    profile: tool
+    kickstart: project
+    status: planned
+    related:
+      - {slug: linux, relation: depends-on}
+  - slug: ci-cd
+    title: CI/CD
+    track: 04-data-infrastructure
+    profile: tool
+    kickstart: project
+    status: planned
+    related:
+      - {slug: git-github, relation: depends-on}
+      - {slug: linux, relation: used-with}
+  - slug: cloudflare-workers
+    title: Cloudflare and Workers
+    track: 04-data-infrastructure
+    profile: tool
+    kickstart: project
+    status: planned
+    related:
+      - {slug: javascript-advanced, relation: depends-on}
+      - {slug: rest-api, relation: used-with}
+      - {slug: nginx, relation: used-with}
+
+  # ---- 05 Architecture and AI ----
+  - slug: dsa
+    title: Data Structures and Algorithms
+    track: 05-architecture-ai
+    profile: theory
+    kickstart: worked-example
+    status: planned
+    related: []
+  - slug: system-design
+    title: System Design
+    track: 05-architecture-ai
+    profile: theory
+    kickstart: worked-example
+    status: planned
+    related:
+      - {slug: rest-api, relation: depends-on}
+      - {slug: sql, relation: used-with}
+      - {slug: nginx, relation: used-with}
+      - {slug: dsa, relation: used-with}
+  - slug: ai-agents
+    title: AI Agent Usage
+    track: 05-architecture-ai
+    profile: tool
+    kickstart: project
+    status: planned
+    related:
+      - {slug: python, relation: used-with}
+      - {slug: rest-api, relation: used-with}
+  - slug: rag
+    title: Retrieval-Augmented Generation (RAG)
+    track: 05-architecture-ai
+    profile: theory
+    kickstart: project
+    status: planned
+    related:
+      - {slug: ai-agents, relation: used-with}
+      - {slug: knowledge-graph, relation: used-with}
+  - slug: knowledge-graph
+    title: Knowledge Graphs
+    track: 05-architecture-ai
+    profile: theory
+    kickstart: project
+    status: planned
+    related: []
+
+  # ---- 06 Professional Practice ----
+  - slug: best-practices
+    title: Best Practices for Developers
+    track: 06-professional-practice
+    profile: practice
+    kickstart: none
+    status: planned
+    related:
+      - {slug: git-github, relation: used-with}
+      - {slug: ci-cd, relation: used-with}
+  - slug: work-life-balance
+    title: Work-Life Balance
+    track: 06-professional-practice
+    profile: practice
+    kickstart: none
+    status: planned
+    related: []
+  - slug: staying-updated
+    title: Staying Up to Date
+    track: 06-professional-practice
+    profile: practice
+    kickstart: none
+    status: planned
+    related:
+      - {slug: knowledge-seeking, relation: used-with}
+  - slug: communication-skills
+    title: Communication Skills
+    track: 06-professional-practice
+    profile: practice
+    kickstart: none
+    status: planned
+    related:
+      - {slug: professional-ethics, relation: used-with}
+  - slug: knowledge-seeking
+    title: Knowledge Seeking
+    track: 06-professional-practice
+    profile: practice
+    kickstart: none
+    status: planned
+    related: []
+  - slug: professional-ethics
+    title: Professional Ethics and Conduct
+    track: 06-professional-practice
+    profile: practice
+    kickstart: none
+    status: planned
+    related:
+      - {slug: best-practices, relation: used-with}

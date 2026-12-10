@@ -1,0 +1,30 @@
+name: Correction report
+description: Report an error, an outdated statement or a broken link
+labels: [correction]
+body:
+  - type: input
+    id: document
+    attributes:
+      label: Document
+      description: Path or title of the document
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Kind of problem
+      options:
+        - Factual error
+        - Outdated version or behavior
+        - Broken link
+        - Example does not run
+        - Unclear explanation
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: What is wrong, and what should it say? Include a source if possible.
+    validations:
+      required: true
