@@ -41,7 +41,7 @@ Status legend: `planned` (not yet written), `draft`, `review`, `published`.
 | Topic | Profile | Status | Last verified |
 | --- | --- | --- | --- |
 | Node.js | framework | planned | - |
-| Express | framework | planned | - |
+| [Express](docs/03-runtimes-frameworks/express.md) | framework | draft | 2026-12-10 |
 | Laravel | framework | planned | - |
 | React | framework | planned | - |
 | Angular | framework | planned | - |

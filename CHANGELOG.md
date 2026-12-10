@@ -10,6 +10,7 @@ All notable changes are recorded here. The format follows [Keep a Changelog](htt
 
 ### Added
 
+- Document "Express" (Express 5.3.0) with its Hello World+ example (`examples/express/`).
 - Document "Linux, Part 1: Shell, Files, Permissions, and Processes" (`linux-1`) with its Hello World+ example (`examples/linux-1/`).
 - Topic "Linux" split into two numbered parts in the registry: `linux-1` (written) and `linux-2` (planned).
 - Pilot document "Git and GitHub" with its Hello World+ example (`examples/git-github/`).
