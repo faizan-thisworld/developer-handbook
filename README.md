@@ -43,7 +43,7 @@ Status legend: `planned` (not yet written), `draft`, `review`, `published`.
 | Node.js | framework | planned | - |
 | [Express](docs/03-runtimes-frameworks/express.md) | framework | draft | 2026-12-10 |
 | Laravel | framework | planned | - |
-| React | framework | planned | - |
+| [React](docs/03-runtimes-frameworks/react.md) | framework | draft | 2026-12-10 |
 | Angular | framework | planned | - |
 | React Native | framework | planned | - |
 

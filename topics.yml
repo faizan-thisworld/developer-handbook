@@ -139,7 +139,7 @@ topics:
     track: 03-runtimes-frameworks
     profile: framework
     kickstart: project
-    status: planned
+    status: draft
     related:
       - {slug: javascript-advanced, relation: depends-on}
       - {slug: typescript, relation: used-with}
