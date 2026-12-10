@@ -12,7 +12,7 @@ reading_time_minutes: 40
 level: beginner-to-intermediate
 tags: [git, github, version-control, collaboration, pull-requests, github-actions]
 related:
-  - slug: linux
+  - slug: linux-1
     relation: used-with
 ---
 
@@ -467,7 +467,7 @@ The expected result is a transcript of every command followed by the line "Tour 
 
 The following topics are planned for this handbook and will be linked when available.
 
-- Used with: Linux (command-line environment).
+- Used with: [Linux, Part 1](linux-1.md) (the command-line environment).
 - Builds on this document: CI/CD (automation triggered by repository events).
 - Used with: Best Practices for Developers (code review and collaboration conventions).
 

@@ -4,8 +4,14 @@ All notable changes are recorded here. The format follows [Keep a Changelog](htt
 
 ## [Unreleased]
 
+### Changed
+
+- Relations that referred to `linux` now refer to `linux-1` (Git and GitHub, CI/CD) or `linux-2` (Apache, Nginx); the Git and GitHub document links to Part 1.
+
 ### Added
 
+- Document "Linux, Part 1: Shell, Files, Permissions, and Processes" (`linux-1`) with its Hello World+ example (`examples/linux-1/`).
+- Topic "Linux" split into two numbered parts in the registry: `linux-1` (written) and `linux-2` (planned).
 - Pilot document "Git and GitHub" with its Hello World+ example (`examples/git-github/`).
 - Topic "Cloudflare and Workers" registered in the registry (planned).
 - Commit message convention in `CONTRIBUTING.md`.

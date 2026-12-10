@@ -9,7 +9,8 @@ Nodes are handbook topics; edges are typed relations declared in `topics.yml`
 ```mermaid
 flowchart LR
   subgraph t01["Foundations"]
-    linux["Linux"]
+    linux_1["Linux, Part 1: Shell, Files, Permissions, and Processes"]
+    linux_2["Linux, Part 2: Networking, systemd, SSH, and Security"]
     git_github["Git and GitHub"]
     sql["SQL"]
     rest_api["REST APIs"]
@@ -57,12 +58,12 @@ flowchart LR
   ai_agents ---|used with| rest_api
   angular -->|depends on| typescript
   apache -.-|alternative to| nginx
-  apache -->|depends on| linux
+  apache -->|depends on| linux_2
   best_practices ---|used with| ci_cd
   best_practices ---|used with| git_github
   best_practices ---|used with| professional_ethics
   ci_cd -->|depends on| git_github
-  ci_cd ---|used with| linux
+  ci_cd ---|used with| linux_1
   cloudflare_workers -->|depends on| javascript_advanced
   cloudflare_workers ---|used with| nginx
   cloudflare_workers ---|used with| rest_api
@@ -71,15 +72,16 @@ flowchart LR
   express -->|depends on| node_js
   express ---|used with| mongodb
   express ---|used with| rest_api
-  git_github ---|used with| linux
+  git_github ---|used with| linux_1
   java ---|used with| kotlin
   knowledge_graph ---|used with| rag
   knowledge_seeking ---|used with| staying_updated
   laravel -->|depends on| php
   laravel ---|used with| rest_api
   laravel ---|used with| sql
+  linux_2 -->|depends on| linux_1
   mongodb -.-|alternative to| sql
-  nginx -->|depends on| linux
+  nginx -->|depends on| linux_2
   nginx ---|used with| system_design
   node_js -->|depends on| javascript_advanced
   react -->|depends on| javascript_advanced
@@ -109,12 +111,12 @@ flowchart LR
 | AI Agent Usage | used with | REST APIs |
 | Angular | depends on | TypeScript |
 | Apache HTTP Server | alternative to | Nginx |
-| Apache HTTP Server | depends on | Linux |
+| Apache HTTP Server | depends on | Linux, Part 2: Networking, systemd, SSH, and Security |
 | Best Practices for Developers | used with | CI/CD |
 | Best Practices for Developers | used with | Git and GitHub |
 | Best Practices for Developers | used with | Professional Ethics and Conduct |
 | CI/CD | depends on | Git and GitHub |
-| CI/CD | used with | Linux |
+| CI/CD | used with | Linux, Part 1: Shell, Files, Permissions, and Processes |
 | Cloudflare and Workers | depends on | Advanced JavaScript |
 | Cloudflare and Workers | used with | Nginx |
 | Cloudflare and Workers | used with | REST APIs |
@@ -123,15 +125,16 @@ flowchart LR
 | Express | depends on | Node.js |
 | Express | used with | MongoDB |
 | Express | used with | REST APIs |
-| Git and GitHub | used with | Linux |
+| Git and GitHub | used with | Linux, Part 1: Shell, Files, Permissions, and Processes |
 | Java | used with | Kotlin |
 | Knowledge Graphs | used with | Retrieval-Augmented Generation (RAG) |
 | Knowledge Seeking | used with | Staying Up to Date |
 | Laravel | depends on | PHP |
 | Laravel | used with | REST APIs |
 | Laravel | used with | SQL |
+| Linux, Part 2: Networking, systemd, SSH, and Security | depends on | Linux, Part 1: Shell, Files, Permissions, and Processes |
 | MongoDB | alternative to | SQL |
-| Nginx | depends on | Linux |
+| Nginx | depends on | Linux, Part 2: Networking, systemd, SSH, and Security |
 | Nginx | used with | System Design |
 | Node.js | depends on | Advanced JavaScript |
 | React | depends on | Advanced JavaScript |

@@ -19,7 +19,8 @@ Status legend: `planned` (not yet written), `draft`, `review`, `published`.
 
 | Topic | Profile | Status | Last verified |
 | --- | --- | --- | --- |
-| Linux | tool | planned | - |
+| [Linux, Part 1: Shell, Files, Permissions, and Processes](docs/01-foundations/linux-1.md) | tool | draft | 2026-12-10 |
+| Linux, Part 2: Networking, systemd, SSH, and Security | tool | planned | - |
 | [Git and GitHub](docs/01-foundations/git-github.md) | tool | draft | 2026-12-10 |
 | SQL | language | planned | - |
 | REST APIs | theory | planned | - |

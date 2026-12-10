@@ -22,13 +22,21 @@ tracks:
 
 topics:
   # ---- 01 Foundations ----
-  - slug: linux
-    title: Linux
+  - slug: linux-1
+    title: "Linux, Part 1: Shell, Files, Permissions, and Processes"
     track: 01-foundations
     profile: tool
     kickstart: project
     status: planned
     related: []
+  - slug: linux-2
+    title: "Linux, Part 2: Networking, systemd, SSH, and Security"
+    track: 01-foundations
+    profile: tool
+    kickstart: project
+    status: planned
+    related:
+      - {slug: linux-1, relation: depends-on}
   - slug: git-github
     title: Git and GitHub
     track: 01-foundations
@@ -168,7 +176,7 @@ topics:
     kickstart: project
     status: planned
     related:
-      - {slug: linux, relation: depends-on}
+      - {slug: linux-2, relation: depends-on}
       - {slug: nginx, relation: alternative-to}
   - slug: nginx
     title: Nginx
@@ -177,7 +185,7 @@ topics:
     kickstart: project
     status: planned
     related:
-      - {slug: linux, relation: depends-on}
+      - {slug: linux-2, relation: depends-on}
   - slug: ci-cd
     title: CI/CD
     track: 04-data-infrastructure
@@ -186,7 +194,7 @@ topics:
     status: planned
     related:
       - {slug: git-github, relation: depends-on}
-      - {slug: linux, relation: used-with}
+      - {slug: linux-1, relation: used-with}
   - slug: cloudflare-workers
     title: Cloudflare and Workers
     track: 04-data-infrastructure

@@ -1,8 +1,14 @@
 {
   "nodes": [
     {
-      "id": "linux",
-      "title": "Linux",
+      "id": "linux-1",
+      "title": "Linux, Part 1: Shell, Files, Permissions, and Processes",
+      "track": "01-foundations",
+      "profile": "tool"
+    },
+    {
+      "id": "linux-2",
+      "title": "Linux, Part 2: Networking, systemd, SSH, and Security",
       "track": "01-foundations",
       "profile": "tool"
     },
@@ -222,7 +228,7 @@
     {
       "source": "apache",
       "relation": "depends-on",
-      "target": "linux"
+      "target": "linux-2"
     },
     {
       "source": "best-practices",
@@ -247,7 +253,7 @@
     {
       "source": "ci-cd",
       "relation": "used-with",
-      "target": "linux"
+      "target": "linux-1"
     },
     {
       "source": "cloudflare-workers",
@@ -292,7 +298,7 @@
     {
       "source": "git-github",
       "relation": "used-with",
-      "target": "linux"
+      "target": "linux-1"
     },
     {
       "source": "java",
@@ -325,6 +331,11 @@
       "target": "sql"
     },
     {
+      "source": "linux-2",
+      "relation": "depends-on",
+      "target": "linux-1"
+    },
+    {
       "source": "mongodb",
       "relation": "alternative-to",
       "target": "sql"
@@ -332,7 +343,7 @@
     {
       "source": "nginx",
       "relation": "depends-on",
-      "target": "linux"
+      "target": "linux-2"
     },
     {
       "source": "nginx",
